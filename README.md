@@ -1,33 +1,35 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:061a2e,55:0a3d62,100:00b4d8&height=270&section=header&text=DEVENDRA%20GUPTA&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=DRAWING%20NO.%20001%20%C2%B7%20BIM%20AUTOMATION%20DEVELOPER%20%C2%B7%20REVIT%20API%20%C2%B7%20AI%20FOR%20CONSTRUCTION&descAlignY=58&descSize=15&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:061a2e,55:0a3d62,100:00b4d8&height=270&section=header&text=DEVENDRA%20GUPTA&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=I%20MAKE%20REVIT%20DO%20THINGS%20AUTODESK%20DIDN%27T%20PLAN%20FOR&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=00B4D8&center=true&vCenter=true&width=820&height=45&lines=%3E+clash_detected%28%29+...+RFI+drafted+by+AI;%3E+3-day+RFI+workflow+%E2%86%92+3-minute+script;%3E+Revit+API+%7C+PyRevit+%7C+Python+%7C+n8n;%3E+AI+writes+the+RFI.+I+drink+chai+and+review+it+%E2%98%95;%3E+if+Revit+needs+1+click%2C+it+should+need+0" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=00B4D8&center=true&vCenter=true&width=860&height=45&lines=%3E+sudo+make_revit_do_what_autodesk_didnt;%3E+RFI+drafted+by+AI.+Reviewed+by+chai+%E2%98%95;%3E+if+%28revit.clicks+%3E+0%29+automate%28%29;%3E+3-day+RFI+%E2%86%92+3-minute+script;%3E+sleep%280%29+%23+optional+anyway" alt="typing" />
 
 <br/>
 
-<a href="https://claude.ai/artifact/ScG3wXT2hPRTvNe1YGM8hh"><img src="https://img.shields.io/badge/OPEN-LIVE_3D_PORTFOLIO-00b4d8?style=for-the-badge&labelColor=061a2e&logo=threedotjs&logoColor=white"/></a>
-<a href="https://linkedin.com/in/devendra-gupta-b943b4377"><img src="https://img.shields.io/badge/LinkedIn-CONNECT-0077B5?style=for-the-badge&labelColor=061a2e&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:devendragupta56789@gmail.com"><img src="https://img.shields.io/badge/EMAIL-HIRE_ME-ffb703?style=for-the-badge&labelColor=061a2e&logo=gmail&logoColor=white"/></a>
+<a href="https://claude.ai/artifact/ScG3wXT2hPRTvNe1YGM8hh"><img src="https://img.shields.io/badge/CLICK_ME-LIVE_3D_PORTFOLIO-00b4d8?style=for-the-badge&labelColor=061a2e&logo=threedotjs&logoColor=white"/></a>
+<a href="https://linkedin.com/in/devendra-gupta-b943b4377"><img src="https://img.shields.io/badge/LinkedIn-STALK_ME_PROFESSIONALLY-0077B5?style=for-the-badge&labelColor=061a2e&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:devendragupta56789@gmail.com"><img src="https://img.shields.io/badge/EMAIL-HIRE_ME_(PLS)-ffb703?style=for-the-badge&labelColor=061a2e&logo=gmail&logoColor=white"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=devendragupta-BIM&color=00b4d8&style=flat-square&label=SHEET+VIEWS&labelColor=061a2e"/>
+<img src="https://komarev.com/ghpvc/?username=devendragupta-BIM&color=00b4d8&style=flat-square&label=PEOPLE+WHO+WANDERED+IN&labelColor=061a2e"/>
 
 </div>
 
 <br/>
 
 ```text
-╔════════════════════════════════════════════════════════════════════════╗
-║ TITLE BLOCK  ·  SHEET A-001  ·  REV. 2026                              ║
-╠════════════════════════════════════════════════════════════════════════╣
-║ DRAWN BY : Devendra Gupta                                              ║
-║ PROJECT  : BIM Automation + AI for Construction                        ║
-║ ROLE     : BIM Automation Developer (part-time) @ BMSI, Gurugram       ║
-║ STUDYING : B.Tech Civil Engg, JUT Ranchi (2025-2029), Year 2           ║
-║ LOCATION : Jamshedpur, Jharkhand, India                                ║
-║ SCALE    : 1 click  ->  0 clicks                                       ║
-║ STATUS   : OPEN FOR COLLABS                                            ║
-╚════════════════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════════════════════════╗
+║ TITLE BLOCK  ·  SHEET A-001  ·  APPROVED BY: CHAI                        ║
+╠══════════════════════════════════════════════════════════════════════════╣
+║ DRAWN BY : Devendra Gupta (and 3 cups of chai)                           ║
+║ ROLE     : BIM Automation Developer @ BMSI, Gurugram (part-time)         ║
+║ ALSO     : 2nd-year Civil Engg student, JUT Ranchi. Yes, both.           ║
+║ LOCATION : Jamshedpur, Jharkhand. Gurugram sees only my Revit files.     ║
+║ FUEL     : Chai (brewing skills: still under review)                     ║
+║ SLEEP    : Optional                                                      ║
+║ SCALE    : 1 click -> 0 clicks                                           ║
+║ BUGS     : Undocumented features                                         ║
+║ STATUS   : OPEN FOR COLLABS. Bring snacks.                               ║
+╚══════════════════════════════════════════════════════════════════════════╝
 ```
 
 ```text
@@ -37,55 +39,58 @@ GENERAL NOTES
  2. AI writes the RFI. I drink chai and review it.
  3. If Revit needs 1 click, it should need 0 clicks.
  4. Sleep is optional. (Contractor has ignored this note.)
+ 5. All dimensions in chai cups unless noted otherwise.
 
 CURRENT OBSESSION
 -----------------
  >> Making Revit do things Autodesk didn't intend.
+    (Autodesk has not been consulted.)
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:061a2e,50:00b4d8,100:061a2e&height=3&section=header" width="100%"/>
 
-## 🚨 Clash Report: Problems I've Eliminated
+## 🚨 Clash Report: Problems I've Personally Evicted
 
 <div align="center">
 
 | ID | Clash detected | Resolution | Status |
 |:--:|----------------|-----------|:------:|
-| `C-01` | Clash reports sit for days before an RFI goes out | Navisworks XML → AI-written RFI → auto-emailed to the right engineer | ✅ **2–3 days → minutes** |
-| `C-02` | Manual conduit-bend and spacing checks | PyRevit Electrical Automation Suite | ✅ **Daily production use at BMSI** |
-| `C-03` | Endless repetitive Revit clicking | AI Copilot for Revit, **30+ features** | 🔧 **v0.15 and growing** |
-| `C-04` | Building data nobody can query | Digital Twin with **25 IoT sensors** + natural-language queries | ✅ **Live** |
-| `C-05` | Standards buried in **2,333 pages** of docs | BIM RAG Assistant | ✅ **Ask, get answers** |
-| `C-06` | Sleep | n/a | ⚠️ **Optional (ignored)** |
+| `C-01` | Clash report sits in an inbox for 3 days while 4 people each assume someone else sent the RFI | Navisworks XML → AI writes the RFI (citing IS 456 & NBC 2016) → emailed to the right engineer | ✅ **2–3 days → minutes. Nobody had to be nagged.** |
+| `C-02` | Someone eyeballing conduit bends and spacing | PyRevit Electrical Automation Suite | ✅ **Used daily at BMSI. Conduits now behave.** |
+| `C-03` | Clicking the same Revit button 400 times | AI Copilot for Revit, **30+ features** | 🔧 **v0.15. It will not stop.** |
+| `C-04` | A building that refuses to tell you how it feels | Digital Twin with **25 IoT sensors** + anomaly detection | ✅ **Now it snitches in plain English** |
+| `C-05` | Nobody has read all **2,333 pages** of ISO 19650, LOD Spec & friends | BIM RAG Assistant | ✅ **I read it so you don't have to** |
+| `C-06` | Imposter syndrome | n/a | ❓ **Not found in model** |
+| `C-07` | Sleep | n/a | ⚠️ **Optional (ignored)** |
 
 </div>
 
 ---
 
-## 📐 Key Dimensions
+## 📐 Key Dimensions (a.k.a. flexing, but with units)
 
 <div align="center">
 
 | 🤖 | 🏛️ | 📚 | ⚡ | 📡 | 🏆 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | **30+** | **12** | **2,333** | **2–3 days → minutes** | **25** | **2nd Place** |
-| Revit AI Copilot features | Revit models, self-taught | Pages in my BIM RAG | per clash cycle | IoT sensors in Digital Twin | State AutoCAD Comp, JH 2025 |
+| Revit AI Copilot features | Revit models, self-taught (YouTube, I see you) | Pages my RAG read so I didn't have to | per clash cycle | IoT sensors telling on a building | State AutoCAD Comp, JH 2025 |
 
 </div>
 
 ---
 
-## ⚙️ Flagship: Clash-to-RFI Pipeline
+## ⚙️ How the Magic Works (No Wizards, Just n8n)
 
 ```mermaid
 flowchart LR
-    A["🏗️ Navisworks<br/>Clash XML"] --> B["🐍 Python<br/>Parser"]
-    B --> C["🧠 Groq AI<br/>LoRA fine-tuned"]
-    C --> D["📖 IS 456 and<br/>NBC 2016 cited"]
+    A["🏗️ Navisworks<br/>Clash XML<br/>(the problem)"] --> B["🐍 Python<br/>Parser"]
+    B --> C["🧠 Groq AI<br/>LoRA fine-tuned<br/>(the brain)"]
+    C --> D["📖 IS 456 and<br/>NBC 2016 cited<br/>(sounds smart)"]
     D --> E["📝 RFI<br/>Drafted"]
     E --> F["⚙️ n8n<br/>Router"]
-    F --> G["📧 Right engineer<br/>gets the email"]
-    style A fill:#061a2e,stroke:#00b4d8,color:#fff
+    F --> G["📧 Right engineer<br/>gets the email<br/>(and I drink chai ☕)"]
+    style A fill:#061a2e,stroke:#ef4444,color:#fff
     style B fill:#061a2e,stroke:#00b4d8,color:#fff
     style C fill:#0a3d62,stroke:#ffb703,color:#fff
     style D fill:#061a2e,stroke:#00b4d8,color:#fff
@@ -96,7 +101,7 @@ flowchart LR
 
 ---
 
-## 🗂️ Sheet Index: Projects
+## 🗂️ Sheet Index: Things I Built Instead of Sleeping
 
 <table>
 <tr>
@@ -106,7 +111,7 @@ flowchart LR
 `Python` `Groq AI` `n8n` `React` `Three.js` `LoRA`
 
 Reads Navisworks XML → AI writes an RFI citing **IS 456 & NBC 2016** → emails the right engineer.
-**2–3 days → minutes.**
+**2–3 days → minutes.** *(The RFI is now faster than the meeting about the RFI.)*
 
 </td>
 <td width="50%" valign="top">
@@ -115,7 +120,7 @@ Reads Navisworks XML → AI writes an RFI citing **IS 456 & NBC 2016** → email
 `PyRevit` `Revit API` `Python` `Excel`
 
 Conduit bend checker, spacing checker, Excel-to-Revit-Schedule.
-**Used in production at BMSI daily.**
+**Used in production at BMSI daily.** *(Real work. Real deadlines. Real chai.)*
 
 </td>
 </tr>
@@ -126,7 +131,7 @@ Conduit bend checker, spacing checker, Excel-to-Revit-Schedule.
 `Python` `Revit API` `Gen AI`
 
 30+ features inside Revit: health score, auto-fix, auto-tag, generative MEP routing.
-**2D floor plan → 3D Revit model.**
+**2D floor plan → 3D Revit model.** *(Yes, really.)*
 
 </td>
 <td width="50%" valign="top">
@@ -135,6 +140,7 @@ Conduit bend checker, spacing checker, Excel-to-Revit-Schedule.
 `React` `Three.js` `scikit-learn` `MQTT`
 
 G+2 building in Three.js + 25 IoT sensors + anomaly detection + natural-language queries.
+*(Ask the building how it's doing. It answers.)*
 
 </td>
 </tr>
@@ -145,6 +151,7 @@ G+2 building in Three.js + 25 IoT sensors + anomaly detection + natural-language
 `LangChain` `ChromaDB` `Groq` `Streamlit`
 
 Ask anything about ISO 19650, LOD Spec, Revit, Navisworks. **2,333 pages ingested.**
+*(Like a senior BIM manager, minus the meetings.)*
 
 </td>
 <td width="50%" valign="top">
@@ -153,7 +160,7 @@ Ask anything about ISO 19650, LOD Spec, Revit, Navisworks. **2,333 pages ingeste
 `Autodesk Revit`
 
 25-storey high-rise, 100-suite hotel, G+7 RCC, G+3 house with rebar.
-**All self-taught.**
+**All self-taught.** *(Rebar included. No, I don't want to talk about the rebar.)*
 
 </td>
 </tr>
@@ -161,7 +168,18 @@ Ask anything about ISO 19650, LOD Spec, Revit, Navisworks. **2,333 pages ingeste
 
 ---
 
-## 🧰 Tools of the Trade
+## 🧪 Skill Levels
+
+```text
+SELF-ASSESSMENT  (self-reported, unaudited, trust me bro)
+---------------------------------------------------------
+Revit API ........ [█████████░]  "it does what I say. mostly."
+Python ........... [█████████░]  "pip install everything"
+Automation ....... [██████████]  "do it twice? script it."
+Clash -> RFI ..... [██████████]  "3 days -> 3 minutes"
+Sleep ............ [██░░░░░░░░]  "optional"
+Making chai ...... [███░░░░░░░]  "still figuring it out"
+```
 
 <div align="center">
 
@@ -189,7 +207,7 @@ Ask anything about ISO 19650, LOD Spec, Revit, Navisworks. **2,333 pages ingeste
 
 ---
 
-## 📊 Site Survey: GitHub Stats
+## 📊 Receipts (I Do Actually Code)
 
 <div align="center">
 
@@ -201,9 +219,43 @@ Ask anything about ISO 19650, LOD Spec, Revit, Navisworks. **2,333 pages ingeste
 
 ---
 
+## ❓ FAQ (Frequently Asked by Nobody, Yet)
+
+<details>
+<summary><b>Is he a civil engineer or a developer?</b></summary>
+<br/>
+Yes.
+</details>
+
+<details>
+<summary><b>Does he sleep?</b></summary>
+<br/>
+Per the general notes: optional.
+</details>
+
+<details>
+<summary><b>Will he automate my job?</b></summary>
+<br/>
+Only the boring parts. You keep the chai.
+</details>
+
+<details>
+<summary><b>He's in 2nd year and already consulting?</b></summary>
+<br/>
+Correct. The professors have been informed. The Revit files have not complained.
+</details>
+
+<details>
+<summary><b>How do I hire him?</b></summary>
+<br/>
+Email him. Mention a repetitive task. Bonus points if it involves Revit, Navisworks or a 3-day workflow that should be 3 minutes.
+</details>
+
+---
+
 ## 🎯 Walk Through the Model (3D)
 
-> GitHub can't run JavaScript, so the interactive portfolio (rotating 3D building, live clash visualizer, orbiting tech stack, particle network) lives here:
+> GitHub can't run JavaScript, so the spinning 3D building, live clash visualizer and orbiting tech stack live here instead. Worth the click:
 
 <div align="center">
 
@@ -218,6 +270,7 @@ Ask anything about ISO 19650, LOD Spec, Revit, Navisworks. **2,333 pages ingeste
 ```text
 STATUS    : OPEN TO  collabs · freelance BIM automation · anything cool
 CONTACT   : devendragupta56789@gmail.com
+PAYMENT   : money, exposure, or chai (in that order)
 ```
 
 <div align="center">
@@ -225,7 +278,7 @@ CONTACT   : devendragupta56789@gmail.com
 <a href="https://linkedin.com/in/devendra-gupta-b943b4377"><img src="https://img.shields.io/badge/LinkedIn-Devendra_Gupta-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:devendragupta56789@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1500&color=FFB703&center=true&vCenter=true&width=640&lines=Got+a+repetitive+Revit+task%3F+Let's+kill+it.;Need+AI+in+your+BIM+workflow%3F+Let's+talk.;Chai+is+on+me+%E2%98%95" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1500&color=FFB703&center=true&vCenter=true&width=700&lines=Got+a+repetitive+Revit+task%3F+Let's+kill+it.;Need+AI+in+your+BIM+workflow%3F+Let's+talk.;Chai+is+on+me+%E2%98%95+(I'll+figure+out+how+to+make+it)" />
 
 <br/>
 
