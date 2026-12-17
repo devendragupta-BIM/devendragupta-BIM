@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://claude.ai/artifact/ScG3wXT2hPRTvNe1YGM8hh"><img src="https://img.shields.io/badge/CLICK_ME-LIVE_3D_PORTFOLIO-00b4d8?style=for-the-badge&labelColor=061a2e&logo=threedotjs&logoColor=white"/></a>
+<a href="https://devendra-gupta-portfolio.onrender.com/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT_MY_WORK-00b4d8?style=for-the-badge&labelColor=061a2e&logo=googlechrome&logoColor=white"/></a>
 <a href="https://linkedin.com/in/devendra-gupta-b943b4377"><img src="https://img.shields.io/badge/LinkedIn-STALK_ME_PROFESSIONALLY-0077B5?style=for-the-badge&labelColor=061a2e&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:devendragupta56789@gmail.com"><img src="https://img.shields.io/badge/EMAIL-HIRE_ME_(PLS)-ffb703?style=for-the-badge&labelColor=061a2e&logo=gmail&logoColor=white"/></a>
 
@@ -219,47 +219,27 @@ Making chai ...... [███░░░░░░░]  "still figuring it out"
 
 ---
 
-## ❓ FAQ (Frequently Asked by Nobody, Yet)
-
-<details>
-<summary><b>Is he a civil engineer or a developer?</b></summary>
-<br/>
-Yes.
-</details>
-
-<details>
-<summary><b>Does he sleep?</b></summary>
-<br/>
-Per the general notes: optional.
-</details>
-
-<details>
-<summary><b>Will he automate my job?</b></summary>
-<br/>
-Only the boring parts. You keep the chai.
-</details>
-
-<details>
-<summary><b>He's in 2nd year and already consulting?</b></summary>
-<br/>
-Correct. The professors have been informed. The Revit files have not complained.
-</details>
-
-<details>
-<summary><b>How do I hire him?</b></summary>
-<br/>
-Email him. Mention a repetitive task. Bonus points if it involves Revit, Navisworks or a 3-day workflow that should be 3 minutes.
-</details>
-
----
-
-## 🎯 Walk Through the Model (3D)
-
-> GitHub can't run JavaScript, so the spinning 3D building, live clash visualizer and orbiting tech stack live here instead. Worth the click:
+## 🐍 Contribution Panel
 
 <div align="center">
 
-<a href="https://claude.ai/artifact/ScG3wXT2hPRTvNe1YGM8hh"><img src="https://img.shields.io/badge/OPEN-INTERACTIVE_PORTFOLIO-00b4d8?style=for-the-badge&labelColor=061a2e&logo=threedotjs&logoColor=white"/></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devendragupta-BIM/devendragupta-BIM/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devendragupta-BIM/devendragupta-BIM/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake eating my commits" src="https://raw.githubusercontent.com/devendragupta-BIM/devendragupta-BIM/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
+## 🌐 Portfolio
+
+> Projects, case studies and everything else, in one place:
+
+<div align="center">
+
+<a href="https://devendra-gupta-portfolio.onrender.com/"><img src="https://img.shields.io/badge/OPEN-PORTFOLIO-00b4d8?style=for-the-badge&labelColor=061a2e&logo=googlechrome&logoColor=white"/></a>
 
 </div>
 
@@ -287,3 +267,38 @@ PAYMENT   : money, exposure, or chai (in that order)
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:00b4d8,50:0a3d62,100:061a2e&height=150&section=footer&reversal=true&text=Let's%20build%20something%20that%20shouldn't%20exist%20yet&fontSize=19&fontColor=ffffff&fontAlignY=62&animation=fadeIn" width="100%"/>
+
+<!--
+==================== SNAKE SETUP (hidden, not shown on profile) ====================
+One-time setup so the snake appears:
+1. In this repo create the file  .github/workflows/snake.yml  with the YAML below.
+2. Go to the Actions tab -> "Generate Snake" -> Run workflow (wait ~1 min).
+3. The snake image then appears in the Contribution Panel section.
+
+name: Generate Snake
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+====================================================================================
+-->
